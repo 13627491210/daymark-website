@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="慢记 Daymark，以日历为核心，把记账、日记、习惯、待办与提醒放回同一条生活时间线。"
+    />
+    <meta name="theme-color" content="#edf7ff" />
+    <title>慢记 Daymark - 把每一天，慢慢记下来</title>
+    <link rel="icon" href="assets/app-icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="慢记官网首页">
+        <img src="assets/app-icon.webp" alt="" width="40" height="40" />
+        <span>慢记</span>
+        <small>Daymark</small>
+      </a>
+
+      <button
+        class="menu-button"
+        type="button"
+        aria-label="打开导航"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        data-menu-button
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="主要导航" data-menu>
+        <a href="#experience">核心体验</a>
+        <a href="#details">功能</a>
+        <a href="#privacy">隐私</a>
+        <a class="nav-cta" href="#download">查看体验</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow hero-reveal">一页看清生活</p>
+            <h1 id="hero-title" class="hero-reveal">慢记 <span>Daymark</span></h1>
+            <p class="hero-line hero-reveal">把散落的生活，<br />收进每一天。</p>
+            <p class="hero-description hero-reveal">
+              日历、记账、日记、习惯与提醒，<br class="desktop-only" />都在同一条时间线上自然归位。
+            </p>
+            <div class="hero-actions hero-reveal">
+              <a class="button button-primary" href="#experience">
+                看看慢记
+                <span aria-hidden="true">↓</span>
+              </a>
+              <span class="version-note">现已支持 iOS · Android · HarmonyOS</span>
+            </div>
+          </div>
+
+          <div class="hero-visual hero-reveal" data-parallax>
+            <div class="hero-poster">
+              <img
+                src="assets/today.webp"
+                alt="慢记今天页面，汇总当日记账、日记和习惯记录"
+                width="1080"
+                height="1920"
+              />
+            </div>
+            <p class="visual-note"><span></span>真实产品界面</p>
+          </div>
+        </div>
+
+        <div class="hero-index" aria-hidden="true">
+          <span>01</span>
+          <span class="index-line"></span>
+          <span>慢慢记录</span>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="慢记支持的记录类型">
+        <div class="signal-track">
+          <span>日历</span><i></i><span>记账</span><i></i><span>日记</span><i></i><span>习惯</span><i></i><span>待办</span><i></i><span>提醒</span><i></i><span>目标</span>
+          <span aria-hidden="true">日历</span><i aria-hidden="true"></i><span aria-hidden="true">记账</span><i aria-hidden="true"></i><span aria-hidden="true">日记</span><i aria-hidden="true"></i><span aria-hidden="true">习惯</span><i aria-hidden="true"></i><span aria-hidden="true">待办</span><i aria-hidden="true"></i><span aria-hidden="true">提醒</span><i aria-hidden="true"></i><span aria-hidden="true">目标</span>
+        </div>
+      </section>
+
+      <section class="experience section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">一条生活时间线</p>
+          <h2 id="experience-title">今天发生的事，<br />不必散落在五个 App 里。</h2>
+          <p>每次记录都回到它发生的那一天。看今天，也看日子如何连成生活。</p>
+        </div>
+
+        <div class="experience-stage reveal">
+          <div class="mode-switcher" role="tablist" aria-label="慢记页面预览">
+            <button
+              id="tab-today"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="preview-panel"
+              data-preview="today"
+            >
+              今天
+            </button>
+            <button
+              id="tab-calendar"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="preview-panel"
+              data-preview="calendar"
+            >
+              日历
+            </button>
+            <button
+              id="tab-review"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="preview-panel"
+              data-preview="review"
+            >
+              回顾
+            </button>
+          </div>
+
+          <div class="preview-copy" aria-live="polite">
+            <p class="preview-number" data-preview-number>01 / 03</p>
+            <h3 data-preview-title>今天，一页看清生活</h3>
+            <p data-preview-description>收支、日记、习惯与待办自然汇总，重要的事一眼就能看见。</p>
+          </div>
+
+          <div id="preview-panel" class="preview-media" role="tabpanel" aria-labelledby="tab-today">
+            <img
+              src="assets/today.webp"
+              alt="慢记今天页面预览"
+              width="1080"
+              height="1920"
+              data-preview-image
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="details section" id="details" aria-labelledby="details-title">
+        <div class="detail-intro reveal">
+          <p class="eyebrow">少一点切换，多一点生活</p>
+          <h2 id="details-title">记录很轻，<br />回看很有分量。</h2>
+        </div>
+
+        <div class="detail-list">
+          <article class="detail-row reveal">
+            <p class="detail-number">01</p>
+            <div>
+              <p class="detail-kicker">记账 · 资产</p>
+              <h3>每一笔，都回到生活里</h3>
+            </div>
+            <p>多账本、多账户与收支趋势，不只告诉你花了多少，也保留这笔钱发生的场景。</p>
+          </article>
+
+          <article class="detail-row reveal">
+            <p class="detail-number">02</p>
+            <div>
+              <p class="detail-kicker">日记 · 瞬间</p>
+              <h3>长故事与小片段，都值得留下</h3>
+            </div>
+            <p>从一句即时感受到一篇完整日记，支持心情、图片、位置和独立日记锁。</p>
+          </article>
+
+          <article class="detail-row reveal">
+            <p class="detail-number">03</p>
+            <div>
+              <p class="detail-kicker">习惯 · 专注</p>
+              <h3>把坚持变成看得见的成长</h3>
+            </div>
+            <p>习惯打卡、目标拆解与专注计时彼此衔接，每一次完成都算数。</p>
+          </article>
+
+          <article class="detail-row reveal">
+            <p class="detail-number">04</p>
+            <div>
+              <p class="detail-kicker">智能记录</p>
+              <h3>说一句，慢记帮你放对位置</h3>
+            </div>
+            <p>中文文字或语音可自动整理成账单、待办、提醒与日记，确认后再保存。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="growth section" aria-labelledby="growth-title">
+        <div class="growth-copy reveal">
+          <p class="eyebrow">陪伴会慢慢长大</p>
+          <h2 id="growth-title">你认真生活的痕迹，<br />会变成一位新的伙伴。</h2>
+          <p>持续记录，解锁成长阶段。它们不催促，只陪你看见微小的积累。</p>
+        </div>
+        <div class="companions reveal" aria-label="慢记成长伙伴">
+          <figure>
+            <img src="assets/fox.webp" alt="小狐成长伙伴" width="420" height="480" loading="lazy" />
+            <figcaption>小狐 · 敏锐地收藏每个瞬间</figcaption>
+          </figure>
+          <figure class="companion-featured">
+            <img src="assets/whale.webp" alt="鲸鱼成长伙伴" width="420" height="480" loading="lazy" />
+            <figcaption>云鲸 · 带着记录去远方</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/panda.webp" alt="熊猫成长伙伴" width="420" height="480" loading="lazy" />
+            <figcaption>团团 · 把日常过得松弛</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="privacy section" id="privacy" aria-labelledby="privacy-title">
+        <div class="privacy-mark reveal" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="privacy-copy reveal">
+          <p class="eyebrow">你的生活，只属于你</p>
+          <h2 id="privacy-title">默认本地保存。<br />决定权始终在你。</h2>
+          <p>
+            账单、日记、习惯等数据默认保存在设备本地。你可以随时导出完整备份，也可以为日记开启独立保护。
+          </p>
+          <ul>
+            <li><span>01</span>本地数据优先</li>
+            <li><span>02</span>可导出、可恢复</li>
+            <li><span>03</span>智能整理确认后写入</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="download section" id="download" aria-labelledby="download-title">
+        <div class="download-inner reveal">
+          <img src="assets/app-icon.webp" alt="慢记 App 图标" width="128" height="128" loading="lazy" />
+          <p class="eyebrow">慢记 Daymark</p>
+          <h2 id="download-title">从今天开始，<br />把日子慢慢记下来。</h2>
+          <p>当前版本 0.0.14 · 支持 iOS、Android 与 HarmonyOS</p>
+          <a class="button button-light" href="#experience">查看产品体验 <span aria-hidden="true">↑</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <img src="assets/app-icon.webp" alt="" width="32" height="32" loading="lazy" />
+        <span>慢记 Daymark</span>
+      </div>
+      <p>把日子慢慢记下来。</p>
+      <p>© 2026 Daymark</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
